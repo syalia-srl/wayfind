@@ -1,5 +1,12 @@
 # Changelog
 
+## v0.1.2
+
+- `aegis map` no longer crashes on a fresh install. The dependency allowed
+  tree-sitter-language-pack 2.x, where the module-level functions wayfind calls
+  moved onto `Pack` and tag queries stop matching; it is now bounded below 2
+  until the port to that API (syalia-srl/aegis#1232).
+
 ## v0.1.1
 
 - A grammar download that stalls no longer hangs every command. Grammars a
