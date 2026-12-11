@@ -1,13 +1,13 @@
 [project]
 name = "wayfind"
-version = "0.1.1"
+version = "0.1.2"
 description = "A tree-sitter map of a git repository: layout, outlines, callers, impact and numbers, for agents and CI"
 readme = "README.md"
 license = "MIT"
 requires-python = ">=3.13"
 dependencies = [
     "tree-sitter>=0.25",
-    "tree-sitter-language-pack>=1.22",
+    "tree-sitter-language-pack>=1.22,<2",
     "typer>=0.24.1",
 ]
 
